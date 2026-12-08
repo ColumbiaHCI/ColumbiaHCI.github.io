@@ -1136,13 +1136,14 @@ html[data-theme="dark"] .talk-pending {
 /* Short text blocks wrap into even lines instead of leaving a one- or
    two-word last line (falls back to normal wrapping in older browsers) */
 .talk-title,
-.talk-item-title,
-.talk-gallery-item figcaption {
+.talk-item-title {
   text-wrap: balance;
 }
-/* Paragraphs keep full-width lines and only avoid a short last line */
+/* Paragraphs and photo captions keep full-width lines and only avoid a short
+   last line (balance split captions into two half-width lines) */
 .talk-item p,
-.talk-body > p {
+.talk-body > p,
+.talk-gallery-item figcaption {
   text-wrap: pretty;
 }
 
